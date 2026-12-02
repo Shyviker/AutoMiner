@@ -1,4 +1,4 @@
-import getpass
+import getpass, sys
 from resources.lib import pynput
 
 keyboard = pynput.keyboard
@@ -42,6 +42,6 @@ print(f"""
     AUTO MINE HOLDS LEFT MOUSE BUTTON.
 
     HIT ENTER TO END PROGRAM.
-    -----------------------------------------------------------------------------------
+    ----------------------------------------------------------
     """)
 getpass.getpass(prompt="Press enter to close program: ")
